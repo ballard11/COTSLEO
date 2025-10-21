@@ -1,0 +1,12 @@
+name: COTSLEO
+channels: [conda-forge, defaults]
+dependencies:
+  - python=3.11
+  - gdal
+  - numpy
+  - scipy
+  - pip
+  - pip:
+      - sarpy
+      - rasterio
+      - matplotlib

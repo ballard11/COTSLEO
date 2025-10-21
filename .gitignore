@@ -1,0 +1,8 @@
+# Ignore local outputs
+data/
+*.tif
+*.nitf
+*.png
+*.json
+*.aux.xml
+.DS_Store
